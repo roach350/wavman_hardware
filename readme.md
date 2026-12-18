@@ -3,7 +3,7 @@
 WAVMAN is an open source portable PCM audio player based around the ATSAMD21 serieis of microcontrollers and the PCM5102 DAC. It supports SD via an SPI interface.
 
 
-![wavman img] (wavman_main.JPG "WAVMAN Assembled and Working")
+![wavman img](wavman_main.JPG "WAVMAN Assembled and Working")
 
 
 ## Revisions and Notes
